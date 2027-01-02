@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-06-17T01:56:08Z",
-            "open_issues": 140,
+            "open_issues": 145,
             "owner": "chinese-poetry",
             "repo": "chinese-poetry",
-            "stars": 54647,
+            "stars": 55014,
             "topics": [
               "chinese",
               "chinese-poetry",
@@ -44,10 +44,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-09-06T06:19:22Z",
-            "open_issues": 244,
+            "open_issues": 247,
             "owner": "OpenMOSS",
             "repo": "MOSS",
-            "stars": 12390,
+            "stars": 12414,
             "topics": [
               "chatgpt",
               "deep-learning",
@@ -75,7 +75,7 @@
             "open_issues": 105,
             "owner": "LianjiaTech",
             "repo": "BELLE",
-            "stars": 8253,
+            "stars": 8237,
             "topics": [
               "bloom",
               "chinese-nlp",
@@ -103,11 +103,11 @@
             "id": 583824526,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-10-25T08:49:04Z",
+            "last_commit": "2026-12-13T09:19:56Z",
             "open_issues": 22,
             "owner": "esbatmop",
             "repo": "MNBVC",
-            "stars": 4319,
+            "stars": 4335,
             "topics": [
               "chinese",
               "chinese-language",
@@ -132,11 +132,11 @@
             "id": 583824526,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-10-25T08:49:04Z",
+            "last_commit": "2026-12-13T09:19:56Z",
             "open_issues": 22,
             "owner": "esbatmop",
             "repo": "MNBVC",
-            "stars": 4319,
+            "stars": 4335,
             "topics": [
               "chinese",
               "chinese-language",
@@ -165,7 +165,7 @@
             "open_issues": 2,
             "owner": "codemayq",
             "repo": "chinese-chatbot-corpus",
-            "stars": 4216,
+            "stars": 4218,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:36.705Z"
@@ -186,7 +186,7 @@
             "open_issues": 137,
             "owner": "dbiir",
             "repo": "UER-py",
-            "stars": 3117,
+            "stars": 3112,
             "topics": [
               "albert",
               "bart",
@@ -228,7 +228,7 @@
             "open_issues": 45,
             "owner": "TigerResearch",
             "repo": "TigerBot",
-            "stars": 2257,
+            "stars": 2253,
             "topics": [
               "chinese",
               "data",
@@ -255,7 +255,7 @@
             "open_issues": 6,
             "owner": "Toyhom",
             "repo": "Chinese-medical-dialogue-data",
-            "stars": 1787,
+            "stars": 1793,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:36.705Z"
@@ -273,10 +273,10 @@
             "language": null,
             "license": null,
             "last_commit": "2023-09-27T12:58:32Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "xiaopangxia",
             "repo": "TCM-Ancient-Books",
-            "stars": 1589,
+            "stars": 1637,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:36.705Z"
@@ -297,7 +297,7 @@
             "open_issues": 10,
             "owner": "CLUEbenchmark",
             "repo": "CLUECorpus2020",
-            "stars": 1023,
+            "stars": 1027,
             "topics": [
               "albert",
               "bert",
@@ -439,10 +439,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-09-06T06:19:22Z",
-            "open_issues": 244,
+            "open_issues": 247,
             "owner": "OpenMOSS",
             "repo": "MOSS",
-            "stars": 12390,
+            "stars": 12414,
             "topics": [
               "chatgpt",
               "deep-learning",
@@ -470,7 +470,7 @@
             "open_issues": 45,
             "owner": "TigerResearch",
             "repo": "TigerBot",
-            "stars": 2257,
+            "stars": 2253,
             "topics": [
               "chinese",
               "data",
@@ -488,16 +488,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
+            "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.",
             "homepage": null,
             "id": 674075444,
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-05T13:55:17Z",
-            "open_issues": 42,
+            "open_issues": 45,
             "owner": "QwenLM",
             "repo": "Qwen",
-            "stars": 22101,
+            "stars": 22256,
             "topics": [
               "chinese",
               "flash-attention",
@@ -522,10 +522,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2024-11-08T08:31:29Z",
-            "open_issues": 282,
+            "open_issues": 283,
             "owner": "baichuan-inc",
             "repo": "Baichuan2",
-            "stars": 4067,
+            "stars": 4058,
             "topics": [
               "artificial-intelligence",
               "benchmark",
@@ -556,10 +556,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-01-13T06:55:26Z",
-            "open_issues": 37,
+            "open_issues": 39,
             "owner": "zai-org",
             "repo": "ChatGLM3",
-            "stars": 13624,
+            "stars": 13604,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:36.705Z"
@@ -569,7 +569,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T01:59:24.924Z",
+    "last_updated": "2027-01-02T10:11:53.505Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Chinese LLM: A curated list of Chinese Large Language Model 中文大语言模型数据集和模型资料汇总",
